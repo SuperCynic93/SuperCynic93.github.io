@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Antonio Rios-Tous | IT Student &amp; Web Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Antonio Rios-Tous, an Information Technology student building accessible, responsive websites with HTML5, CSS3, and JavaScript.">
+  <meta name="author" content="Antonio Rios-Tous">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">Antonio <span class="brand-accent">Rios-Tous</span></a>
+
+      <div class="header-actions">
+        <button type="button" id="theme-toggle" class="icon-btn" aria-pressed="false">
+          <span class="theme-icon" aria-hidden="true">&#9790;</span>
+          <span class="theme-label">Dark theme</span>
+        </button>
+
+        <button type="button" id="menu-toggle" class="menu-btn" aria-expanded="false" aria-controls="primary-nav">
+          <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="menu-label">Menu</span>
+        </button>
+      </div>
+
+      <nav class="site-nav" aria-label="Primary">
+        <ul id="primary-nav" class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- HOME / HERO -->
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Information Technology Student</p>
+          <h1 id="hero-title">Hi, I'm Antonio. I build clear, accessible websites.</h1>
+          <p class="lead">I combine IT coursework with real customer-facing experience to design pages that work for everyone, on any screen.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#projects">View my projects</a>
+            <a class="btn btn-secondary" href="#contact">Contact me</a>
+          </div>
+        </div>
+        <figure class="hero-photo">
+          <img src="images/profile.jpg" alt="Antonio Rios-Tous" width="480" height="480" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="container">
+        <h2 id="about-title" class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="card about-intro">
+            <h3>Who I am</h3>
+            <p>I'm an Information Technology student who also works in retail sales and as a clerk. Every day I help customers find the right products for restoring and maintaining stone floors, countertops, and stairs, and many of the people I serve mainly speak Spanish.</p>
+            <p>That job taught me that good communication is a technical skill. Whether I'm explaining a product at the counter or building a web page, the goal is the same: make the next step obvious for the person in front of me.</p>
+          </div>
+          <div class="card">
+            <h3>Interests</h3>
+            <ul class="tag-list">
+              <li>Accessible web design</li>
+              <li>Data backup &amp; preservation</li>
+              <li>PC hardware</li>
+              <li>Video games</li>
+              <li>AI tools</li>
+              <li>Technical writing</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Goals</h3>
+            <p>Finish my IT degree, keep building practical web projects, and grow into a role where I can support both systems and the people who use them.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section section-alt" aria-labelledby="skills-title">
+      <div class="container">
+        <h2 id="skills-title" class="section-title">Skills</h2>
+        <p class="section-intro">Technical skills and areas of knowledge, with where I've applied each one.</p>
+
+        <div class="table-wrap" role="region" aria-labelledby="skills-caption" tabindex="0">
+          <table class="skills-table" role="table">
+            <caption id="skills-caption">Skills and experience summary</caption>
+            <thead role="rowgroup">
+              <tr role="row">
+                <th scope="col" role="columnheader">Skill</th>
+                <th scope="col" role="columnheader">Category</th>
+                <th scope="col" role="columnheader">Level</th>
+                <th scope="col" role="columnheader">Where I've used it</th>
+              </tr>
+            </thead>
+            <tbody role="rowgroup">
+              <tr role="row">
+                <th scope="row" role="rowheader">HTML5 (semantic markup)</th>
+                <td role="cell" data-label="Category">Web development</td>
+                <td role="cell" data-label="Level">Intermediate</td>
+                <td role="cell" data-label="Where I've used it">COP3835 labs and this portfolio</td>
+              </tr>
+              <tr role="row">
+                <th scope="row" role="rowheader">CSS3, Flexbox &amp; Grid</th>
+                <td role="cell" data-label="Category">Web development</td>
+                <td role="cell" data-label="Level">Intermediate</td>
+                <td role="cell" data-label="Where I've used it">Responsive, mobile-first layouts</td>
+              </tr>
+              <tr role="row">
+                <th scope="row" role="rowheader">JavaScript &amp; the DOM</th>
+                <td role="cell" data-label="Category">Web development</td>
+                <td role="cell" data-label="Level">Beginner&ndash;Intermediate</td>
+                <td role="cell" data-label="Where I've used it">Navigation, form validation, project gallery</td>
+              </tr>
+              <tr role="row">
+                <th scope="row" role="rowheader">Web accessibility (WCAG)</th>
+                <td role="cell" data-label="Category">Design</td>
+                <td role="cell" data-label="Level">Intermediate</td>
+                <td role="cell" data-label="Where I've used it">Keyboard support, labels, contrast</td>
+              </tr>
+              <tr role="row">
+                <th scope="row" role="rowheader">Git &amp; GitHub Pages</th>
+                <td role="cell" data-label="Category">Tools</td>
+                <td role="cell" data-label="Level">Beginner</td>
+                <td role="cell" data-label="Where I've used it">Version control and deployment</td>
+              </tr>
+              <tr role="row">
+                <th scope="row" role="rowheader">Windows setup &amp; troubleshooting</th>
+                <td role="cell" data-label="Category">IT support</td>
+                <td role="cell" data-label="Level">Intermediate</td>
+                <td role="cell" data-label="Where I've used it">Configuring and maintaining my own systems</td>
+              </tr>
+              <tr role="row">
+                <th scope="row" role="rowheader">Backup &amp; storage (NAS, checksums)</th>
+                <td role="cell" data-label="Category">IT systems</td>
+                <td role="cell" data-label="Level">Beginner&ndash;Intermediate</td>
+                <td role="cell" data-label="Where I've used it">Personal media preservation project</td>
+              </tr>
+              <tr role="row">
+                <th scope="row" role="rowheader">Customer service &amp; sales</th>
+                <td role="cell" data-label="Category">Professional</td>
+                <td role="cell" data-label="Level">Advanced</td>
+                <td role="cell" data-label="Where I've used it">Retail sales and clerk work</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 id="projects-title" class="section-title">Projects</h2>
+        <p class="section-intro">This gallery is generated with JavaScript from an array of project objects. Use the filters to narrow it down.</p>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web</button>
+          <button type="button" class="filter-btn" data-filter="it" aria-pressed="false">IT systems</button>
+          <button type="button" class="filter-btn" data-filter="writing" aria-pressed="false">Writing</button>
+        </div>
+
+        <p id="project-count" class="project-count" aria-live="polite"></p>
+
+        <div id="project-gallery" class="project-gallery">
+          <noscript><p>Turn on JavaScript to see the project gallery.</p></noscript>
+        </div>
+
+        <details class="json-panel">
+          <summary>View the project data as JSON</summary>
+          <p class="json-note">Created with <code>JSON.stringify()</code>; the gallery restores your last filter with <code>JSON.parse()</code>.</p>
+          <pre id="project-json" tabindex="0"></pre>
+        </details>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-alt" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 id="contact-title" class="section-title">Contact</h2>
+        <p class="section-intro">Send me a message. This form is a demo: it checks your input in the browser and does not send data anywhere. Fields marked <span aria-hidden="true">*</span><span class="visually-hidden">with an asterisk</span> are required.</p>
+
+        <form id="contact-form" class="card contact-form" novalidate>
+          <div id="form-errors" class="form-summary" role="alert" tabindex="-1" hidden></div>
+
+          <div class="form-row">
+            <label for="name">Full name <span class="req" aria-hidden="true">*</span></label>
+            <input type="text" id="name" name="name" autocomplete="name" required minlength="2" maxlength="60"
+                   pattern="[A-Za-zÀ-ÿ' .\-]+" aria-describedby="name-hint name-error">
+            <p id="name-hint" class="hint">2 to 60 letters.</p>
+            <p id="name-error" class="error" aria-live="polite"></p>
+          </div>
+
+          <div class="form-row">
+            <label for="email">Email address <span class="req" aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" autocomplete="email" required maxlength="100"
+                   aria-describedby="email-hint email-error">
+            <p id="email-hint" class="hint">Example: name@example.com</p>
+            <p id="email-error" class="error" aria-live="polite"></p>
+          </div>
+
+          <div class="form-row">
+            <label for="topic">What is this about? <span class="req" aria-hidden="true">*</span></label>
+            <select id="topic" name="topic" required aria-describedby="topic-error">
+              <option value="">Choose a topic</option>
+              <option value="project">A project idea</option>
+              <option value="job">A job or internship</option>
+              <option value="feedback">Feedback on this site</option>
+              <option value="other">Something else</option>
+            </select>
+            <p id="topic-error" class="error" aria-live="polite"></p>
+          </div>
+
+          <fieldset class="form-row">
+            <legend>Preferred language for my reply <span class="req" aria-hidden="true">*</span></legend>
+            <div class="choice-group">
+              <label class="choice"><input type="radio" name="language" value="english" required aria-describedby="language-error"> English</label>
+              <label class="choice"><input type="radio" name="language" value="spanish" aria-describedby="language-error"> Spanish</label>
+            </div>
+            <p id="language-error" class="error" aria-live="polite"></p>
+          </fieldset>
+
+          <div class="form-row">
+            <label for="message">Message <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="message" name="message" rows="5" required minlength="20" maxlength="500"
+                      aria-describedby="message-count message-error"></textarea>
+            <p id="message-count" class="hint">0 of 500 characters (minimum 20)</p>
+            <p id="message-error" class="error" aria-live="polite"></p>
+          </div>
+
+          <div class="form-row">
+            <label class="choice">
+              <input type="checkbox" id="consent" name="consent" required aria-describedby="consent-error">
+              I understand this is a demo form and no message will be sent.
+            </label>
+            <p id="consent-error" class="error" aria-live="polite"></p>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Send message</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Antonio Rios-Tous. Built with HTML5, CSS3, and JavaScript for COP3835.</p>
+      <a href="#home">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
